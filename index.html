@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Star · 我的第一个 GitHub Pages 站点</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #1f2329;
+      --muted: #646a73;
+      --accent: #2563eb;
+      --border: #e5e6eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 640px;
+      width: 100%;
+      padding: 48px 40px;
+      text-align: center;
+    }
+    .star {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 20px;
+      display: block;
+      fill: #f59e0b;
+    }
+    h1 { font-size: 28px; font-weight: 600; margin-bottom: 12px; }
+    p { color: var(--muted); margin-bottom: 24px; }
+    .badge {
+      display: inline-block;
+      background: #eff6ff;
+      color: var(--accent);
+      border: 1px solid #bfdbfe;
+      border-radius: 999px;
+      padding: 6px 16px;
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+    .steps { text-align: left; margin-top: 8px; }
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px 0;
+      border-top: 1px solid var(--border);
+    }
+    .step-num {
+      flex: 0 0 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .step-text strong { display: block; font-size: 15px; font-weight: 500; }
+    .step-text span { font-size: 13px; color: var(--muted); }
+    code { background: var(--bg); padding: 1px 6px; border-radius: 4px; font-size: 13px; }
+    footer { margin-top: 28px; font-size: 13px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <svg class="star" viewBox="0 0 24 24" aria-label="星形图标">
+      <path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 6 20.6l1.4-6.8L2.3 9.1l6.9-.8L12 2z"/>
+    </svg>
+    <h1>Star 站点已上线</h1>
+    <p>这是通过 GitHub Pages 部署的第一个静态页面。</p>
+    <div class="badge">https://miegaozi.github.io/star/</div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-text"><strong>代码托管在 GitHub</strong><span>仓库：miegaozi/star</span></div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-text"><strong>每次更新只需三条命令</strong><span><code>git add .</code> → <code>git commit</code> → <code>git push</code></span></div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-text"><strong>免费域名自动生效</strong><span>Pages 会在每次 push 后重新构建发布</span></div>
+      </div>
+    </div>
+    <footer>由 <a href="https://pages.github.com/">GitHub Pages</a> 提供托管</footer>
+  </main>
+</body>
+</html>
